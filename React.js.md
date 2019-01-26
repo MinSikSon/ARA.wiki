@@ -33,9 +33,18 @@
 * ### 누구든지 하는 리액트 2편: 리액트 프로젝트 시작하기 (https://velopert.com/3621)
 1. 2 번째 편에서는 환경 설정에 관한 설명을 한다.
 1. node.js 설치 시, $ nvm install --lts 했는데 반응 없을 때 참고 (https://gist.github.com/falsy/8aa42ae311a9adb50e2ca7d8702c9af1)
+1. OS X CLI 에서 $ yarn start 하고 나서 멈출 때.. control + c 해주면 된다....
 
 * ### 누구든지 하는 리액트 3편: JSX (https://velopert.com/3626)
-1. JSX ??
-
-
-
+> JSX 는 html 이 아니라 javascript
+1. HTML 과 비슷한 문법으로 작성을 하면 이를 React.createElement 를 사용하는 자바스크립트 형태로 변환시켜줍니다.
+> 예제에서 사용하는 html tag (참고: https://opentutorials.org/course/1058)
+1. \<div\> : 태그자체는 특별한 의미가 없으며 문서의 영역을 지정하는데 사용합니다.
+1. \<input\>
+> JSX 에서 꼭 지켜야 하는 규칙
+1. 꼭 닫혀야 하는 태그
+1. 감싸져 있는 엘리먼트 : 두 개 이상의 엘리먼트는 무조건 하나의 엘리먼트로 감싸져있어야 합니다. 
+1. JSX 안에 자바스크립트 값 사용하기 : 값을 선언 후 바꿔야 할 땐 let, 그리고 바꾸지 않을 땐 const 를 사용하시면 됩니다.
+1. 조건부 렌더링 : JSX 내부에서 조건부 렌더링을 할 때는 보통 삼항 연산자를 사용하거나, AND 연산자를 사용합니다. 반면에 if 문을 사용 할 수는 없어요 (사용하려면 IIFE(즉시 실행 함수 표현) 을 사용해아합니다.) 삼항연산자는 true 일 때와 false 일 때 다른것들을 보여주고 싶을 떄 사용하는 반면, AND 연산자의 경우 단순히 우리의 조건이 true 일 때만 보여주고 false 경우 아무것도 보여주고 싶지 않을 때 사용합니다.
+1. style 과 className
+1. 주석
