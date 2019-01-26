@@ -1,2 +1,2 @@
-[React.jc 강좌] https://velopert.com/775
+[React.jc 강좌] https://velopert.com/3613
 
