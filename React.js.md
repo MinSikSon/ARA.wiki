@@ -64,4 +64,19 @@ camelCase, 이벤트에 전달해주는 값은 함수 여야 한다
 
 * ### 누구든지 하는 리액트 5편: LifeCycle API
 (https://velopert.com/3631)
-1. 컴포넌트 초기 생성
+1. 컴포넌트 초기 생성 : constructor, componentWillMount, componentDidMount
+1. 컴포넌트 업데이트 : componentWillReceiveProps, getDerivedStateFromProps, shouldComponentUpdate, componentWillUpdate, getSnapshotBeforeUpdate, componentDidUpdate
+1. 컴포넌트 제거 : componentWillUnmount
+1. 컴포넌트에 에러 발생 : componentDidCatch
+1. 렌더링 부분에서 오류 발생하는 이유들 : 존재하지 않는 함수 호출, 객체나 배열 존재하지 않음
+
+* ### 누구든지 하는 리액트 6편: input 상태 관리하기
+(https://velopert.com/3634)
+1. 프로젝트 생성하기
+1. 첫번째 컴포넌트, PhoneForm 만들기 : input 다루기, 부모 컴포넌트에게 정보 전달하기
+
+* ### 누구든지 하는 리액트 7편: 배열 다루기 (1) 생성과 렌더링
+(https://velopert.com/3636)
+1. 데이터 추가
+1. 데이터 렌더링
+
