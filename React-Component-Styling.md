@@ -33,6 +33,7 @@ https://velog.io/@velopert/react-component-styling
 1. Sass 가이드 (https://sass-guidelin.es/ko/)
 1. Sass 에서는 두가지의 확장자 (.scss/.sass) 를 지원
 * .scss 와 .sass 는 아주 다르다고..
+1. sass-loader 설정 커스터마이징
 
 ### .scss
 1. 우선, node-sass 라는 라이브러리를 설치해야합니다. 이 라이브러리는 Sass 를 CSS 로 변환해줍니다.
@@ -44,4 +45,3 @@ https://velog.io/@velopert/react-component-styling
 4. create-react-app 으로 만든 프로젝트는 기본적으로 .git 설정도 되어있는데요, **yarn eject 는 아직 git 에 커밋되지 않은 변화가 있다면 진행이 되지 않으니, 먼저 커밋을 해주어야 합니다**.
 
 ***
-
