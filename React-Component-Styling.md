@@ -22,6 +22,10 @@ https://velog.io/@velopert/react-component-styling
 
 ### 컴포넌트의 최상위 html 요소에는 컴포넌트 이름과 동일한 이름으로 클래스명을 지으시고
 
+### flex (출처 - https://opentutorials.org/course/2418/13526)
+1. flex를 사용하기 위해서는 컨테이너 태그에 display:flex 속성을 부여해야 합니다. 
+2. 또한 flex-direction을 이용해서 정렬방향을 바꿀 수 있습니다.
+
 ### Sass 
 1. Sass (Syntactically Awesome Style Sheets: 문법적으로 짱 멋진 스타일시트) 는 CSS pre-processor 로서, 복잡한 작업을 쉽게 할 수 있게 해주고, 코드의 재활용성을 높여줄 뿐 만 아니라, 코드의 가독성을 높여주어 유지보수를 쉽게해줍니다.
 1. Sass 강좌 (https://velopert.com/1712)
@@ -39,3 +43,4 @@ https://velog.io/@velopert/react-component-styling
 4. create-react-app 으로 만든 프로젝트는 기본적으로 .git 설정도 되어있는데요, **yarn eject 는 아직 git 에 커밋되지 않은 변화가 있다면 진행이 되지 않으니, 먼저 커밋을 해주어야 합니다**.
 
 ***
+
