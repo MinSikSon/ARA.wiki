@@ -13,6 +13,12 @@
 * 모던 웹 어플 -> 사용자와 인터랙션이 많다
 * 렌더링을 서버쪽에서 담당? -> 렌더링을 위한 서버 자원 낭비 -> 불필요한 트래픽 낭비
 
+> 읽어볼만한1) Traditional Web Page (https://poiemaweb.com/js-spa) 
+> <img src="https://poiemaweb.com/img/traditional-webpage-lifecycle.png" width="50%"/>
+
+
+> 읽어볼만한2) 서버 사이드 렌더링 (https://subicura.com/2016/06/20/server-side-rendering-with-react.html)
+
 ### 뷰 렌더링을 유저의 브라우저에서!!
 * 리액트 라이브러리 혹은 프레임워크를 사용!
 * 웹 어플을 브라우저에 로드한 이후에는, 정말 필요한 데이터만 서버에서 전달 받는다.
@@ -29,4 +35,4 @@
 * react-router 는 클라이언트 사이드 라우팅을 간단하게 해준다.
 * 게다가 react-router 는 서버 사이드 렌더링도 도와주는 도구들이 함께 딸려온다.
 * 추가적으로 react-router 는 react-native 에서도 사용 될 수 있다.
-> 그래서.. react-router 는 여러 화면으로 구성된 웹 어플을 만든다면 필수로 사용되는 라이브러리다.
+> react-router 는 여러 화면으로 구성된 웹 어플을 만든다면 필수로 사용되는 라이브러리다.
