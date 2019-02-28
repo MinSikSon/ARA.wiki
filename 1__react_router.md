@@ -36,3 +36,6 @@
 * 게다가 react-router 는 서버 사이드 렌더링도 도와주는 도구들이 함께 딸려온다.
 * 추가적으로 react-router 는 react-native 에서도 사용 될 수 있다.
 > react-router 는 여러 화면으로 구성된 웹 어플을 만든다면 필수로 사용되는 라이브러리다.
+
+> 잠시 눈 정화~
+> <img src="https://github.com/MinSikSon/ARA/blob/master/img/Shizuoka__wasabi_icecream.jpeg?raw=true" width="40%"/>
