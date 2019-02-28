@@ -1,4 +1,4 @@
-> react router 학습 글입니다. [출처: https://velopert.com/3417]
+> react router 학습 글입니다. (출처: https://velopert.com/3417)
 
 ### SPA (Single Page Application)
 * 말 그대로, 페이지가 1개인 어플리케이션이란 뜻
@@ -39,3 +39,12 @@
 
 > 잠시 눈 정화~
 > <img src="https://github.com/MinSikSon/ARA/blob/master/img/Shizuoka__wasabi_icecream.jpeg?raw=true" width="40%"/>
+
+
+### SPA 단점
+* 웹 어플 규모가 커지면 -> 자바스크립트 파일 사이즈 너무 커진다
+* 유저가 실제 방문하지 않을 수도 있는 페이지에 대한 렌더링 관련 스크립트도 불러온다.
+* 이를 어떻게 극복하나...
+> Code Splitting 으로 극복!
+
+> Route 별로 파일들을 나눠서 트래픽과 로딩속도 개선 할 수 있다.
