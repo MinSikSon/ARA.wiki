@@ -13,18 +13,20 @@
 
 ### ex
 * html 코드가 있고, 표시되는 값을 바꿔주려면 DOM Element에 대한 reference를 찾고, 해당 DOM에 접근하여 원하는 작업을 해줘야 한다.
+> DOM : https://github.com/MinSikSon/ARA/wiki/0__DOM
 
-# DOM
-### DOM
-> 출처 : https://ko.wikipedia.org/wiki/문서_객체_모델
-* 문서 객체 모델(DOM; Document Object Model)은 객체 지향 모델로써 **구조화된 문서를 표현하는 형식**
-* DOM은 플랫폼/언어 중립적으로 구조화된 문서를 표현하는 W3C의 공식 표준
-* DOM은 또한 W3C가 표준화한 여러 개의 API의 기반이 된다
-* 문서의 구조적 형태를 제공하므로, javascript와 같은 스크립트 언어를 사용하여 **문서 내용과 시각적 표현을 수정할 수 있다.**
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/DOM-model.svg/440px-DOM-model.svg.png" width="50%"/>
+### 그래서 여러 웹 라이브러리나 프레임워크 들이 하는 역할이?
+* 웹 개발할 때 귀찮은..
+* DOM 관리와 상태값 업데이트 관리를 최소화 -> 오직 기능 개발, 그리고 UI 구현에 집중할 수 있도록 도와준다.
+* 대표적인 라이브러리 / 프레임워크로 **
+Angular (<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/AngularJS_logo.svg/440px-AngularJS_logo.svg.png" width="15%"/>), 
+Ember (<img src="https://upload.wikimedia.org/wikipedia/en/6/69/Ember.js_Logo_and_Mascot.png" width="12%"/>), Backbone (<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Backbone.js_logo.svg/400px-Backbone.js_logo.svg.png" width="15%"/>), 
+Vue (<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Vue.js_Logo_2.svg/440px-Vue.js_Logo_2.svg.png" width="5%"/>), 
+React (<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/440px-React-icon.svg.png" width="8%"/>) ** 등이 있다.
 
-### DOM
-> 출처 : http://codingnuri.com/javascript-tutorial/html-dom-document-object-model-overview.html
-* DOM(Document Object Model)은 **HTML 문서의 모든 요소에 접근하는 방법을 정의한 API**다.
-* DOM 객체는 텍스트와 이미지, 하이퍼링크, 폼 엘리먼트 등의 각 문서 엘리먼트를 나타낸다. 자바스크립트 코드에서는 동적인 HTML을 만들어내기 위해 DOM 객체에 접근해서 조작할 수 있다.
+### 프론트엔드 3 대장 : React, Angular, Vue 의 특징
+* React : "컴포넌트"라는 개념에 집중되어 있는 Library. 
+> cf. 컴포넌트 : 데이터를 넣으면 우리가 지정한 UI를 조립해서 보여주는 역할
+* Angular : 라우터, http client 등 웹 프로젝트에 필요한 대부분의 도구들이 프레임워크 안에 내장
+* Vue : 입문자가 사용하기에 정말 쉽다. 공식 라우터, 상태관리 라이브러리가 존재한다.
 
