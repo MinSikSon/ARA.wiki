@@ -22,3 +22,5 @@
 * static 은 언제 붙이나?
     * <code>DefaultProps = {}</code> 사용할 때, DefaultProps 앞에 static 안붙이면.. 아래 같은 경고 뜬다.
 > index.js:2177 Warning: Setting defaultProps as an instance property on Counter is not supported and will be ignored. Instead, define defaultProps as a static property on Counter.
+* props ..
+    * <code>\<Counter onIncrement={handleIncrement} \/\></code> 요런식으로 사용할 때, Counter 컴포넌트 입장에서 전달받는, onIncrement가 props 이다..!
