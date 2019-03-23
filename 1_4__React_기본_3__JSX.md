@@ -24,3 +24,26 @@
 > index.js:2177 Warning: Setting defaultProps as an instance property on Counter is not supported and will be ignored. Instead, define defaultProps as a static property on Counter.
 * props ..
     * <code>\<Counter onIncrement={handleIncrement} \/\></code> 요런식으로 사용할 때, Counter 컴포넌트 입장에서 전달받는, onIncrement가 props 이다..!
+    * 아래 조금 더 긴 예시를..
+<pre><code>
+class ComponentA extends React.Componet {
+    render(){
+        return(){
+            <code><</code>div<code>></code>
+                {this.props.propsA} // Bstate 가 화면에 출력될 듯?
+            <code><</code><code>/</code>div<code>></code>
+        };
+    }
+}
+</code></pre>
+
+<pre><code>
+class ComponentB extends React.Componet {
+    const Bstate;
+    render(){
+        return(){
+            <code><</code>ComponentA propsA={Bstate}<code>/></code>
+        };
+    }
+}
+</code></pre>
