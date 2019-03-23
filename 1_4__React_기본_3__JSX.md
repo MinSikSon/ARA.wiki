@@ -1,1 +1,21 @@
 > 그냥 [여기](https://velopert.com/3626) 글을 읽어보자
+
+# JSX
+* 자바스크립트
+* html과 비슷한 문접으로 작성하면, 이를 React.createElement를 사용하는 자바스크립트 형태로 변환시켜준다.
+* xml 형태의 코드를 js로 변환해야 하기 때문에, 몇 가지 규칙을 준수해야 한다.
+
+### 꼭 닫혀야 하는 태그 + 감싸져 있는 엘리먼트
+* <code>\<div\></code> 이렇게 태그 열었으면 당연히 <code>\<\/div\></code> 이렇게 닫아야..
+* 그리고, 두 개 이상의 엘리먼트는 무조건 하나의 엘리먼트로 감싸져 있어야 한다.
+* <code>\<div\>\<\/div\></code> 로 닫아주거나.. <code>\<Fragment\>\<\/Fragment\></code>로 닫아주면 된다.
+
+### JSX 안에 js 값 사용하기
+* <code>{name} 와 같이 중괄호 사용하면 된다.</code>
+
+### 기타
+* <code>const</code> : 한번 선언하고 바뀌지 않는 값을 설정할 때 사용
+* <code>let</code> : 바뀌게 될 수 있는 값 설정할 때 사용
+* <code>var</code> : let과 유사하지만, scope가 함수 단위
+> const와 let은 scope가 블론 단위이다. <br/>
+> ES6에서는, var은 쓸 일이 없다고 하네.. let이랑 const만 사용...!!
