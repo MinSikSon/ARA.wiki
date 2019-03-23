@@ -19,3 +19,6 @@
 * <code>var</code> : let과 유사하지만, scope가 함수 단위
 > const와 let은 scope가 블론 단위이다. <br/>
 > ES6에서는, var은 쓸 일이 없다고 하네.. let이랑 const만 사용...!!
+* static 은 언제 붙이나?
+    * <code>DefaultProps = {}</code> 사용할 때, DefaultProps 앞에 static 안붙이면.. 아래 같은 경고 뜬다.
+> index.js:2177 Warning: Setting defaultProps as an instance property on Counter is not supported and will be ignored. Instead, define defaultProps as a static property on Counter.
