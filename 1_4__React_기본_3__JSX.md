@@ -17,7 +17,7 @@
 * <code>const</code> : 한번 선언하고 바뀌지 않는 값을 설정할 때 사용
 * <code>let</code> : 바뀌게 될 수 있는 값 설정할 때 사용
 * <code>var</code> : let과 유사하지만, scope가 함수 단위
-> const와 let은 scope가 블론 단위이다. <br/>
+> const와 let은 scope가 블록 단위이다. <br/>
 > ES6에서는, var은 쓸 일이 없다고 하네.. let이랑 const만 사용...!!
 * static 은 언제 붙이나?
     * <code>DefaultProps = {}</code> 사용할 때, DefaultProps 앞에 static 안붙이면.. 아래 같은 경고 뜬다.
